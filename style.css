@@ -55,18 +55,15 @@ body {
 }
 
 .about-box,
-.projects-box,
+.muziq-box,
 .stamps {
     border: 2px solid #ffffff;
     background: transparent;
     box-sizing: border-box;
 }
 
-.about-box {
-    padding: 10px 20px;
-}
-
-.projects-box {
+.about-box,
+.muziq-box {
     padding: 10px 20px;
 }
 
@@ -80,12 +77,42 @@ body {
     gap: 10px;
 }
 
+.albums {
+    padding: 10px;
+    overflow: hidden;
+}
+
+.album-loop {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+    width: max-content;
+    animation: scroll-albums 35s linear infinite;
+}
+
+.album-loop img {
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid #ffffff;
+    box-sizing: border-box;
+}
+
+@keyframes scroll-albums {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(calc(-50% - 10px));
+    }
+}
+
 .about-box p,
-.projects-box p {
+.muziq-box p {
     margin: 0 0 10px 0;
 }
 
-.about-box p:last-child,
-.projects-box p:last-child {
+.about-box p:last-child
+.muziq-box p:last-child{
     margin-bottom: 0;
 }
