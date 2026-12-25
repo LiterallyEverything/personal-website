@@ -67,6 +67,10 @@ body {
     padding: 10px 20px;
 }
 
+.muziq-box {
+    overflow: hidden;
+}
+
 .stamps {
     padding: 10px;
     display: flex;
@@ -88,10 +92,12 @@ body {
     flex-wrap: nowrap;
     gap: 20px;
     width: max-content;
-    animation: scroll-albums 35s linear infinite;
+    animation: scroll-albums 60s linear infinite;
 }
 
 .album-loop img {
+    width: 175px;
+    height: 175px;
     object-fit: cover;
     flex-shrink: 0;
     border: 2px solid #ffffff;
